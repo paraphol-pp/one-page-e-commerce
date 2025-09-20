@@ -1,0 +1,516 @@
+:root{
+    --pink:palevioletred;
+    --orange: orangered;
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    list-style: none;
+    text-decoration: none;
+}
+
+body{
+    background-color: #fff;;
+}
+
+.container{
+    max-width: 1500px;
+    margin: 0 auto;
+}
+
+
+.navBar{
+    position: sticky;
+    top: 0;
+    z-index: 999;
+    width: 100%;
+    height: 85px;
+    background-color: black;
+    box-shadow: 3px 3px 10px rgba(0, 0, 0, 0.3);
+}
+.navBar .container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    
+}
+
+.navBar .container .logo{
+    position: relative;
+    display: flex;
+    align-items: center;
+    margin: 10px;
+    cursor: pointer;
+    
+}
+
+.navBar .container .logo p{
+    margin-right: 20px;
+    font-size: 50px;
+    color: black;
+    font-weight: 700;
+    display: flex;
+    transform: translate(10%, 5%);
+}
+
+.navBar .container .logo .bg-logo{
+    position: absolute;
+    background:var(--orange);;
+    padding: 20px;
+    top: 17.2px;
+    left: -1.5px;
+    border-top-left-radius: 8px;
+}
+
+
+.navBar .container .logo .bg-logo-circlr{
+    position: absolute;
+    background: black;
+    padding: 1.5px;
+    border-radius: 50%;
+    left: 34px;
+    top: 19px;
+}
+
+
+.navBar .container .logo h3{
+    font-size: 30px;
+    color: white;
+    border-bottom: 2px solid white;
+}
+
+.navBar .container .menu{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.navBar .container .menu ul{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.navBar .container .menu ul li a{
+    color: white;
+    font-size: 20px;
+    font-weight: 300;
+}
+
+.navBar .container .menu .btn-rgt {
+    background: var(--orange);
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+    padding: 10px 20px;
+    border-radius: 20px;
+    margin-left: 20px;
+    cursor: pointer;
+}
+
+
+.navBar .container .menu ul li a:hover{
+    color: var(--orange);
+    transition: 0.2s ease;
+    border-bottom: 2px solid var(--orange);
+}
+
+.homeBanner .swiper-wrapper .firstSlide,
+.homeBanner .swiper-wrapper .secondSlide {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.homeBanner .swiper-wrapper .firstSlide {
+    background-image: url(img/banner1.avif);
+}
+
+.homeBanner .swiper-wrapper .secondSlide {
+    background-image: url(img/banner2.avif);
+}
+
+.homeBanner .swiper-wrapper .firstSlide::before,
+.homeBanner .swiper-wrapper .secondSlide::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.4);
+}
+
+
+.homeBanner .content{
+    position: relative;
+    width: 500px;
+    height: 200px;
+    top: 30%;
+    left: 15%;
+}
+
+.homeBanner .swiper-wrapper .firstSlide .content h1,
+.homeBanner .swiper-wrapper .secondSlide .content h1{
+    font-size: 30px;
+    color: white;
+    letter-spacing: 1.5px;
+    text-transform: capitalize;
+}
+
+.homeBanner .swiper-wrapper .firstSlide .content p,
+.homeBanner .swiper-wrapper .secondSlide .content p{
+    font-size: 40px;
+    font-weight: 800;
+    color: white;
+    margin-top: 10px;
+    text-transform: capitalize;
+}
+
+
+.homeBanner .swiper-wrapper .firstSlide .content a,
+.homeBanner .swiper-wrapper .secondSlide .content a{
+    background: var(--orange);
+    color: white;
+    font-size: 20px;
+    font-weight: 600;
+    text-align: center;
+    padding: 20px;
+    display: inline-block;
+    margin-top: 30px;
+    width: 200px;
+    border-radius: 10px;   
+}
+
+.homeBanner .swiper-button-prev,
+.homeBanner .swiper-button-next{
+    color: white;
+    width: 50px;
+    height: 50px;
+    display: flex;
+    top: 30%;
+    border-radius: 50%;
+    padding: 10px;
+    margin-top: 200px;
+}
+/* fuctional */
+.fuctional .row{
+    position: relative;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    margin-top: 100px;
+}
+
+.fuctional .row .col {
+    border: 1px solid rgba(0, 0, 0, 0.2);
+    padding: 50px;
+    width: 100%;
+    height: 100%;
+    text-align: center;
+    box-shadow: 0px 5px 10px rgba(0, 0, 0, 0.2);
+}
+
+.fuctional .row .col i{
+    background: var(--orange);
+    font-size: 50px;
+    padding: 10px;
+    color: #fff;
+    border-radius: 50px;
+    margin-bottom: 40px;
+}
+
+.fuctional .row .col h3{
+    font-size: 25px;
+    font-weight: 500;
+}
+
+.fuctional .row .col p{
+    margin-top: 20px;
+    font-size: 17px;
+    line-height: 1.5;
+}
+
+/* Promotion */
+.promotion .row{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    margin-top: 150px;
+    gap: 100px;
+}
+
+.promotion .row .col .content{
+    position: absolute;
+    width: 400px;
+    height: 150px;
+    margin: 20px;
+    top: 40vh;
+}
+
+.promotion .row .col .content h3{
+    font-size: 30px;
+    color: white;
+    text-transform: capitalize;
+}
+
+.promotion .row .col .content p{
+    font-size: 16px;
+    color: white;
+    line-height: 1.5;
+}
+
+.promotion .row .col .content a{
+    background: var(--orange);
+    color: white;
+    font-size: 20px;
+    font-weight: 600;
+    text-align: center;
+    padding: 10px;
+    display: inline-block;
+    margin-top: 15px;
+    width: 200px;
+}
+
+
+.promotion .row{
+    display: flex;
+    justify-content: space-between;
+}
+.promotion .row .col{
+    position: relative;
+    width: 100%;
+    height: 60vh;
+    background-size: cover;
+    background-position: center;
+}
+.promotion .row .item1{background-image: url(img/promotion1.avif);}
+.promotion .row .item2{background-image: url(img/promotion2.avif);}
+.promotion .row .item3{background-image: url(img/promotion3.avif);}
+
+
+.promotion .row .col::before{
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.2);
+
+}
+/* product */
+.product h1{
+    margin-top: 200px;
+    text-align: center;
+    font-size: 50px;
+}
+
+.product .line{
+    border-bottom: 4px solid var(--orange);
+    max-width: 25%;
+    display: flex;
+    margin: 0 auto;
+    margin-top: 15px;
+    margin-bottom: 50px;
+}
+
+.product .row{
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 30px;
+}
+
+.product .row .col{
+    /* border: 1px solid red; */
+    width: 100%; height: 300px;
+    overflow: hidden;
+    cursor: pointer;
+    margin-top: 50px;
+}
+
+
+.product .row .col .insite{
+    position: relative;
+    /* border: 1px solid blue; */
+    width: 100%; height: 100%;
+    padding: 10px;
+}
+
+.product .row .col .insite .image{
+    width: 100%; height: 70%;
+    background-size: cover;
+    background-position: center;
+    border-radius: 15px;
+}
+
+.product .row .col:nth-child(1) .image{background-image: url(img/product/product1.avif);}
+.product .row .col:nth-child(2) .image{background-image: url(img/product/product2.avif);}
+.product .row .col:nth-child(3) .image{background-image: url(img/product/product3.avif);}
+.product .row .col:nth-child(4) .image{background-image: url(img/product/product4.avif);}
+.product .row .col:nth-child(5) .image{background-image: url(img/product/product5.avif);}
+.product .row .col:nth-child(6) .image{background-image: url(img/product/product6.avif);}
+.product .row .col:nth-child(7) .image{background-image: url(img/product/product7.avif);}
+.product .row .col:nth-child(8) .image{background-image: url(img/product/product8.avif);}
+.product .row .col:nth-child(9) .image{background-image: url(img/product/product9.avif);}
+.product .row .col:nth-child(10) .image{background-image: url(img/product/product10.avif);}
+
+.product .row .col .content {
+    line-height: 1.5;
+}
+.product .row .col .content h3{
+    margin-top: 10px;
+    font-size: 20px;
+}
+
+.product .row .col .content span{
+    font-size: 17px;
+}
+
+.product .row .col .content p{
+    font-size: 18px;
+    font-weight: 500;
+}
+
+/* Photoevent */
+
+.photoEvent .firstEvent{
+    position: relative;
+    overflow: hidden;
+    width: 100%; height: 70vh;
+    margin-top: 150px;
+}
+
+.photoEvent .firstEvent .image{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: url(img/limited.avif);
+    background-position: center;
+    background-size: cover;
+    z-index: 0;
+}
+
+
+.photoEvent .firstEvent .image::before{
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.2);
+}
+
+.photoEvent .firstEvent .content{
+    position: relative;
+    display: block;
+    top: 30%;
+    left: 10%;
+    width: 450px;
+}
+
+.photoEvent .firstEvent .content p{
+    color: #fff;
+    font-size: 23px;
+}
+
+.photoEvent .firstEvent .content h1{
+    color: #fff;
+    margin-top: 20px;
+}
+
+.photoEvent .firstEvent .content span{
+    color: #fff;
+    display: flex;
+    margin-top: 20px;
+}
+
+.photoEvent .firstEvent .content h3{
+    color: #fff;
+    margin-top: 10px;
+    text-transform: capitalize;
+
+}
+
+.photoEvent .firstEvent .content a{
+    padding: 15px 35px;
+    background: var(--orange);
+    display: inline-block;
+    color: #fff;
+    font-size: 20px;
+    font-weight: 600;
+    border-radius: 10px;
+    margin-top: 40px;
+}
+
+
+/* Footer Page*/
+.footer{
+    margin-top: 200px;
+    background: black;
+    padding: 20px 0;
+    color: white;
+}
+
+.footer .row{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr) ;
+    gap: 20px;
+    padding: 50px;
+}
+
+.footer .row .col{
+    width: 350px;
+}
+
+.footer .row .col h3{
+    font-size: 23px;
+    font-weight: 500;
+    color: var(--orange);
+}
+
+.footer .row .col p{
+    margin-top: 20px;
+    line-height: 1.5;
+    color: whitesmoke;
+    font-weight: 200;
+    font-size: 15px;
+}
+
+.footer .row .col i{
+    color: white;
+    background: var(--orange);
+    padding: 5px;
+    border-radius: 50%;
+    font-size: 25px;
+    margin-right: 15px;
+    margin-top: 20px;
+}
+
+.footer .row .col ul li{
+    margin-top: 20px;
+}
+
+.footer .row .col ul li a {
+    line-height: 1.5;
+    color: whitesmoke;
+    font-weight: 200;
+    font-size: 15px;
+}
+
+.footer .line {
+    border-bottom: 2px solid orangered;
+    margin: 0 50px;
+}
+
+.footer .text-line {
+    display: flex;
+    justify-content: space-between;
+    margin: 20px 50px;
+}
